@@ -1,0 +1,2 @@
+{"sessionId":"65975a","runId":"post-fix","hypothesisId":"H0_payloadShape","location":"index.html:subscribe:payloadParse","message":"Parsed Buttondown response","data":{"resStatus":422,"payloadType":"object","payloadKeys":["detail"]},"timestamp":1773951448756}
+{"sessionId":"65975a","runId":"post-fix","hypothesisId":"H2_fallbackIsObject","location":"index.html:subscribe:fallback","message":"Non-400/409 fallback type/shape","data":{"fallbackType":"object","fallbackKeys":["0"],"fallbackTextPresent":false,"payloadType":"object","payloadKeys":["detail"]},"timestamp":1773951448757}
